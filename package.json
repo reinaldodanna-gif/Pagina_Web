@@ -1,0 +1,19 @@
+{
+  "name": "pagina-web",
+  "version": "1.0.0",
+  "description": "Yo soy Dragonite",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://reinaldodanna-gif.github.io/RJ/"
+  },
+  "author": "Reinaldo Danna",
+  "license": "ISC",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1"
+  }
+}

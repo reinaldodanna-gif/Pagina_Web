@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Dragonite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header-principal">
+        <div class="brand"></div>
+        <img src="pokeball.png" width="100" height="100">
+        <h1>Dragonite</h1>
+        </div>
+
+        <nav class="nav-principal">
+
+            <ul>
+                <li><a href="https://www.santotomas.cl/">Inicio</a></li>
+                <li><a href="https://www.tupuedes.cl/">Servicios</a></li>
+                <li><a href="https://www.tupuedes.cl/contacto/">Contactanos</a></li>
+                <li><a href="https://www.tupuedes.cl/preguntas-frecuentes/">Preguntas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="caja">
+        <img src="dragonitegif.gif" id="gif">
+    </div>
+
+    <main>
+        <section id="hero">
+            <h2>Innovación para el mundo real</h2>
+            <p>Usamos estándares W3C para crear el futuro.</p>
+        </section>
+
+        <section id="servicios">
+            <h3>Nuestros Servicios </h3>
+        </section>
+
+        <article id="servicios">
+            <h3>Todos los Servicios</h3>
+        </article>
+
+    </main>
+
+    <form action="/enviar" method="POST">
+        <div id="input-nombre"> <!-- id de nuestro DIV para darle diseño en style.css -->
+            <h2>Ingresa tus datos: </h2>
+            <label for="nombre">Nombre:</label> <!-- Texto arriba del input -->
+            <input type="text" name="nombre" placeholder="Ingrese su nombre" pattern=".{2,16}"
+                title="Ingrese su nombre completo (2-16 caracteres)" required>
+            <label for="apellido">Apellido:</label> <!-- Texto arriba del input -->
+            <input type="text" name="apellido" placeholder="Ingrese su apellido" pattern=".{2,16}"
+                title="Ingrese su apellido completo (2-16 caracteres)" required>
+            <label for="email">Email:</label> <!-- Texto arriba del input -->
+            <input type="email" name="email" placeholder="Correo Electrónico" required>
+            <textarea name="comentario" placeholder="Tu comentario aquí"></textarea>
+        </div>
+
+        <button class="button-87" role="button">Ingresar</button>
+    </form>
+
+    <h1 id="estilotituloYT">Funny Moments</h1>
+    <iframe id="video" src="https://www.youtube.com/embed/X0nKcBT9g0E?si=FmFYRbOuxbli7GTR" title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <aside>
+        <h4>Siguenos</h4>
+
+        <li><a href="https://www.facebook.com/login.php?next=https%3A%2F%2Fwww.facebook.com%2Findex.php%2F">Facebook</a>
+        </li>
+        <li><a href="https://www.instagram.com/">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/explore">TikTok</a></li>
+
+        <p>¡Lanzamos nuestro nuevo Kit de Arquitectura!</p>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 - Programación Web IP-CFT Santo Tomás</p>
+    </footer>
+</body>
+
+</html>

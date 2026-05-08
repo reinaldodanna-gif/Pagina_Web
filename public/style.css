@@ -1,0 +1,134 @@
+.header-principal {
+    background-color: #eea333;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-principal ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-principal a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+body {
+    background-color: #cd853f;
+    font-family: Lucida Console;
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    background-color: rgb(110, 75, 75);
+    display: flex;
+    width: "100%";
+    height: 30px;
+}
+
+aside {
+    background-color: rgb(110, 75, 75);
+    display: flex;
+    font-size: 15px;
+
+
+}
+
+h1 {
+    color: beige;
+    font-size: 50px;
+    font-family: "Time new Roman";
+    text-align: center;
+}
+
+/* CSS */
+.button-87 {
+    margin: 10px;
+    padding: 15px 30px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    border-radius: 10px;
+    display: block;
+    border: 0px;
+    font-weight: 700;
+    box-shadow: 0px 0px 14px -7px #f09819;
+    background-image: linear-gradient(45deg, #FF512F 0%, #F09819 51%, #FF512F 100%);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+}
+
+.button-87:hover {
+    background-position: right center;
+    color: #fff;
+    text-decoration: none;
+}
+
+.button-87:active {
+    transform: scale(0.95);
+}
+
+#estilotituloYT {
+    color: #f0c8c0;
+    font-size: 50px;
+    text-align: left;
+    display: flex;
+}
+
+#caja {
+    background-color: transparent;
+    width: 300px;
+    height: 300px;
+}
+
+#gif {
+    width: 200px;
+    height: 200px;
+}
+
+#video {
+    width: 70%;
+    height: 400px;
+}
+
+footer {
+    background-color: rgb(110, 75, 75);
+    display: flex;
+    width: 100%;
+    height: 30px;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .header-principal {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .nav-principal ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #caja {
+        width: 90%;
+        height: auto;
+        min-height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 25px auto;
+    }
+}
